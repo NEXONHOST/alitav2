@@ -18,7 +18,7 @@ require (
 	github.com/sirupsen/logrus v1.9.3
 	github.com/spf13/viper v1.20.1
 	go.mongodb.org/mongo-driver v1.17.4
-	golang.org/x/text v0.27.0
+	golang.org/x/text v0.26.0
 )
 
 require (
