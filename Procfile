@@ -1,1 +1,2 @@
-worker: ./bin/Alita_Robot
+web: go run main.go
+migrate: go run main.go migrate
